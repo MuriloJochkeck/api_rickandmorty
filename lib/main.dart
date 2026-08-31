@@ -1,11 +1,14 @@
+// Widgets básicos do Flutter e componentes Material.
 import 'package:flutter/material.dart';
 import 'package:api_rickandmorty/screens/characterscreen.dart';
 import 'package:api_rickandmorty/screens/episodescreen.dart';
 
+// Ponto de entrada do aplicativo.
 void main() {
   runApp(MaterialApp(home: TelaInicial()));
 }
 
+// Tela inicial com atalhos para as áreas do aplicativo.
 class TelaInicial extends StatelessWidget {
   @override
   Widget build(BuildContext context) {

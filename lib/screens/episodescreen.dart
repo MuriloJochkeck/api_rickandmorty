@@ -1,15 +1,18 @@
+// Conversão do JSON retornado pela API.
 import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
 import 'package:api_rickandmorty/models/episode.dart';
 import 'package:api_rickandmorty/models/character.dart';
 
+// Tela que lista episódios usando um FutureBuilder.
 class Episodescreen extends StatefulWidget {
 
   @override
   State<Episodescreen> createState() => _EpisodescreenState();
 }
 
+// Estado da tela de episódios.
 class _EpisodescreenState extends State<Episodescreen> {
   Future<List<Episode>> pageData() async {
     // Essa função vai fazer a requisição na API e retornar os resultados.
@@ -56,6 +59,7 @@ class _EpisodescreenState extends State<Episodescreen> {
 }
 
 /// Widget do card do episódio no formato da referência.
+// Card visual de um episódio.
 class _EpisodeCard extends StatefulWidget {
   final Episode episode;
 

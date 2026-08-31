@@ -1,6 +1,8 @@
+// Conversão entre texto JSON e estruturas Dart.
 import 'dart:convert';
 import 'package:http/http.dart' as http;
 
+// Metadados de paginação retornados pela API.
 class Info {
   int count;
   int pages;
@@ -22,6 +24,7 @@ class Info {
   );
 }
 
+// Entidade que representa um personagem.
 class Character {
   int id;
   String name;
@@ -88,6 +91,7 @@ class Character {
   }
 }
 
+// Resposta paginada de personagens.
 class CharacterResponse {
   Info info;
   List<Character> results;

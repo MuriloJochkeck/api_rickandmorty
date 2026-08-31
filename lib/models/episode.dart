@@ -1,7 +1,9 @@
+// Conversão entre texto JSON e estruturas Dart.
 import 'dart:convert';
 import 'package:http/http.dart' as http;
 import 'package:api_rickandmorty/models/character.dart';
 
+// Entidade que representa um episódio.
 class Episode {
   int id;
   String name;
@@ -50,6 +52,7 @@ class Episode {
   }
 }
 
+// Resposta paginada de episódios.
 class EpisodeResponse {
   Info info;
   List<Episode> results;
